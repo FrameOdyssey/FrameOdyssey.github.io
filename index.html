@@ -45,6 +45,29 @@
       <button id="btnToggleTheme" class="btn btn--ghost" title="Cambiar tema"><i class="bi bi-moon-stars"></i></button>
     </div>
   </header>
+  
+  <!-- Carrusel (moved to top) -->
+  <div id="heroCarousel" class="carousel slide container mt-4" data-bs-ride="carousel" data-bs-interval="3000" data-bs-pause="hover">
+    <div class="carousel-inner rounded-4 border border-primary-subtle">
+      <div class="carousel-item active">
+        <img src="assets/lenovo-l15-gen1.png" class="d-block w-100 product__img" alt="Lenovo L15 Gen1" loading="lazy">
+      </div>
+      <div class="carousel-item">
+        <img src="assets/lenovo-l15-gen2.png" class="d-block w-100 product__img" alt="Lenovo L15 Gen2" loading="lazy">
+      </div>
+      <div class="carousel-item">
+        <img src="assets/dell-latitude-7420.png" class="d-block w-100 product__img" alt="Dell Latitude 7420" loading="lazy">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
 
   <!-- HERO -->
   <section id="inicio" class="hero py-4">
@@ -70,29 +93,6 @@
         <h3>Estado del sistema</h3>
         <p>Temperatura, drivers y estabilidad: lo medimos — no adivinamos.</p>
       </div>
-    </div>
-
-    <!-- Carrusel -->
-    <div id="heroCarousel" class="carousel slide container mt-4" data-bs-ride="carousel" data-bs-interval="3000" data-bs-pause="hover">
-      <div class="carousel-inner rounded-4 border border-primary-subtle">
-        <div class="carousel-item active">
-          <img src="assets/lenovo-l15-gen1.png" class="d-block w-100 product__img" alt="Lenovo L15 Gen1" loading="lazy">
-        </div>
-        <div class="carousel-item">
-          <img src="assets/lenovo-l15-gen2.png" class="d-block w-100 product__img" alt="Lenovo L15 Gen2" loading="lazy">
-        </div>
-        <div class="carousel-item">
-          <img src="assets/dell-latitude-7420.png" class="d-block w-100 product__img" alt="Dell Latitude 7420" loading="lazy">
-        </div>
-      </div>
-      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
-        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Anterior</span>
-      </button>
-      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
-        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Siguiente</span>
-      </button>
     </div>
   </section>
 

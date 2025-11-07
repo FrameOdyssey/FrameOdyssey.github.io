@@ -1,6 +1,18 @@
 :root{
-  --bg:#0e1420; --bg-alt:#121a2a; --text:#e6ecff; --muted:#9fb0d3;
-  --primary:#2d72ff; --primary-2:#0ea5ff; --card:#0f172a; --shadow:0 10px 30px rgba(0,0,0,.35);
+  /* amplified color palette (darker backgrounds, brighter primaries) */
+  --bg:#081226; --bg-alt:#0d2038; --text:#f3f8ff; --muted:#97bfe8;
+  --primary:#1e6eff; --primary-2:#00b8ff; --card:#0d1730; --shadow:0 12px 36px rgba(0,0,0,.4);
+}
+
+/* Light-theme variable overrides to keep amplified contrast in light mode */
+.theme--light {
+  --bg: #f6f9ff;
+  --bg-alt: #eef5ff;
+  --text: #071228;
+  --muted: #2e466f;
+  --primary: #235bff;
+  --primary-2: #0ea5ff;
+  --card: #ffffff;
 }
 *{box-sizing:border-box} html,body{margin:0;padding:0}
 body{font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--text);
@@ -326,6 +338,97 @@ body.theme--light{ background:#f6f8ff; color:#1c1f2e }
   .hero__wrap { margin: 0; }
 }
 
+/* Mobile: center specific hero texts and improve WhatsApp button */
+@media (max-width: 768px) {
+  /* center heading, paragraph and process list inside hero */
+  .hero__text {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .hero__text h2, .hero__text p, .hero__text h5 {
+    margin-left: 0;
+    margin-right: 0;
+    width: 100%;
+    max-width: 760px;
+  }
+  .hero__text ol {
+    padding-left: 0;
+    list-style-position: inside;
+    margin: 6px 0 0;
+  }
+  .hero__text ol li { margin:6px 0; }
+
+  /* center the status card below text and make it visually centered */
+  .hero__card {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+  }
+
+  /* Make CTA buttons stacked, centered and enlarge WhatsApp button with icon */
+  .hero__cta { width: 100%; align-items: center; }
+  .hero__cta .btn { width: 100%; max-width: 340px; }
+
+  /* Specifically style the WhatsApp link in hero to be more prominent */
+  .hero__cta a[href*="wa.me"] {
+    background: linear-gradient(90deg,#25D366,#128C7E);
+    border: none;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-weight: 700;
+    box-shadow: 0 10px 30px rgba(18,140,126,.12);
+  }
+  .hero__cta a[href*="wa.me"]::before {
+    content: "";
+    display: inline-block;
+    width: 20px; height: 20px;
+    background-image: url("assets/whatsapp.png");
+    background-size: cover; background-position: center;
+  }
+
+  /* Also improve repair WhatsApp button inside repair reveal */
+  #repairReveal .btn--wa, .repair__reveal .btn--wa {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 14px;
+  }
+}
+
 /* === v12.3: Legibilidad del texto en 'Estado del sistema' === */
 .hero__card p{ color:#cfe0ff; font-weight:500; opacity:0.95 }
 .theme--light .hero__card p{ color:#1e2a4d; opacity:1 }
+
+/* Improve contrast for hero text in light theme */
+.theme--light .hero__text p{ color: #2a3b68; }
+.theme--light .hero__text h2{ color: #0b1428; }
+.theme--light .hero__text h5,
+.theme--light .hero__text ol,
+.theme--light .hero__text ol li { color: #33436b; }
+
+/* Center hero (texto que no está en cuadro) on small screens */
+@media (max-width: 768px) {
+  .hero__text {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .hero__text h2, .hero__text p {
+    margin-left: 0;
+    margin-right: 0;
+    max-width: 720px;
+  }
+  /* make CTAs centered and comfortable on small screens */
+  .hero__cta { width: 100%; align-items: center; }
+  .hero__cta .btn { width: 100%; max-width: 340px; }
+}
