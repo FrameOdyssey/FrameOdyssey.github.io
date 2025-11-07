@@ -304,6 +304,28 @@ body.theme--light{ background:#f6f8ff; color:#1c1f2e }
 #servicios .card:hover{ transform:scale(1.03); box-shadow:0 14px 36px rgba(0,0,0,.20) }
 
 
+/* Mobile: colocar el carrusel arriba del hero para mejor visual en teléfono */
+@media (max-width: 768px) {
+  /* invertir el orden visual: el carousel (heredero) quedará encima del contenido hero */
+  .hero {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 16px;
+  }
+  /* asegurar que el carousel ocupe el ancho completo y se ajuste bien */
+  #heroCarousel {
+    order: -1;
+    width: 100%;
+    margin-top: 0;
+  }
+  /* reducir la altura de las imágenes en móvil para evitar scroll innecesario */
+  #heroCarousel .carousel-item img {
+    height: 220px;
+  }
+  /* ajustar el contenedor del hero para que se vea compacto en móvil */
+  .hero__wrap { margin: 0; }
+}
+
 /* === v12.3: Legibilidad del texto en 'Estado del sistema' === */
 .hero__card p{ color:#cfe0ff; font-weight:500; opacity:0.95 }
 .theme--light .hero__card p{ color:#1e2a4d; opacity:1 }
