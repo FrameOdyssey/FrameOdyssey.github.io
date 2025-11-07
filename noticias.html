@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Noticias — Frame Odyssey</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Artículos y noticias relacionadas a mantenimiento y rendimiento." />
+  <meta name="keywords" content="Frame Odyssey, reparación laptops, gaming, mantenimiento, Santo Domingo, RTX, optimización" />
+  <meta name="author" content="Frame Odyssey" />
+  <meta property="og:title" content="Noticias — Frame Odyssey" />
+  <meta property="og:description" content="Artículos y noticias relacionadas a mantenimiento y rendimiento." />
+  <meta property="og:image" content="assets/logo.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__wrap">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Frame Odyssey Logo" class="brand__logo">
+        <div>
+          <h1 class="brand__title">Frame Odyssey</h1>
+          <p class="brand__tag">Potencia tu tecnología, optimiza tu futuro</p>
+        </div>
+      </div>
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#productos">Productos</a>
+        <a href="enlaces.html">Enlaces</a>
+        <a href="noticias.html">Noticias</a>
+        <a href="contacto.html" class="btn btn--sm">Contacto</a>
+        <select id="currencySel" aria-label="Moneda">
+          <option value="DOP" selected>DOP RD$</option>
+          <option value="USD">USD $</option>
+        </select>
+      </nav>
+      <div class="d-flex gap-2">
+        <a href="privacidad.html" class="btn btn--ghost btn--sm"><i class="bi bi-shield-lock"></i> Privacidad</a>
+        <button id="btnToggleTheme" class="btn btn--ghost" title="Cambiar tema"><i class="bi bi-moon-stars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+  <div class="container">
+    <h2 class="section__title">Noticias y Artículos</h2>
+    <div class="grid grid--2">
+      <article class="card">
+        <h3><i class="bi bi-newspaper"></i> Cómo elegir una laptop para gaming y estudio</h3>
+        <p class="section__subtitle">Consejos prácticos para equilibrar rendimiento, temperatura y batería.</p>
+        <p>Considera CPU eficiente (H/HS/U), GPU con buen rendimiento por watt y una solución térmica adecuada. La RAM de 16 GB y un SSD NVMe de 500 GB son un buen punto de partida.</p>
+      </article>
+      <article class="card">
+        <h3><i class="bi bi-newspaper"></i> Por qué es importante el mantenimiento preventivo</h3>
+        <p class="section__subtitle">Evita thermal throttling y alarga la vida útil de tus componentes.</p>
+        <p>La limpieza periódica y la pasta térmica de calidad reducen temperaturas, mejoran la estabilidad y permiten sostener el rendimiento en cargas prolongadas.</p>
+      </article>
+    </div>
+  </div>
+</section>
+  <footer class="footer">
+    <div class="container footer__wrap">
+      <span>© <span id="year"></span> Frame Odyssey</span>
+      <div class="footer__socials">
+        <a href="https://www.instagram.com/frameodysseyofficial" target="_blank" rel="noopener"><img src="assets/instagram.png" alt="Instagram" class="icon-wa"></a>
+        <a href="https://youtube.com/@frameodyssey23?si=n6eIZ7JOELSTPQYe" target="_blank" rel="noopener"><img src="assets/youtube.png" alt="YouTube" class="icon-wa"></a>
+        <a href="https://www.tiktok.com/@frameodyssey23" target="_blank" rel="noopener"><img src="assets/tiktok.png" alt="TikTok" class="icon-wa"></a>
+        <a href="https://www.facebook.com/FrameOdyssey" target="_blank" rel="noopener"><img src="assets/facebook.png" alt="Facebook" class="icon-wa"></a>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
